@@ -1,17 +1,18 @@
-VON ALPHA Survival: Credits
+VON ALPHA Survival: Credits <3
 
-DISCLAIMER: AI assisted debugging and modification to SCRIPTING ONLY were used during the making of this game to port systems and mechanics for optimizing gameplay & flow.
+[DISCLAIMER]: We are transparent of AI usage in the making of this game. See $2: for details on how it was utilized in this project and how we believe its well intentioned.
 
+- - - - - $1: CREDITS - - - - - 
 iLarpped: Programming, Building, SFX Design, UI Design, FX Design
 17KMilitiaries: Animating, Modeling, Building, FX Design
 cheke300133: SFX Design
 54Strawberry65: SFX Design
-layslol (non-roblox ign): SFX Design
+layslol (non-roblox ign): SFX Design, OST creation
 
 OTHER CONTRIBS
 s0cssc: VON AI Base
 jonas_alonso: AK Model Fix
-frostilism: Game SourceCodeBase
+frostilism: Source Code Base (est. march 5th 2025)
 
 Thanks to all of the hard working developers of CHAIN for the massive inspiration, including but not limited to:
 Yurixzaaa
@@ -32,3 +33,43 @@ godofBuur
 
 and thank YOU for playing :3
 - VON Development Team
+
+- - - - - $2: AI USAGE - - - - - 
+(This message was written by iLarpped)
+(please [resize] this message to format)
+
+Artificial Intelligence and generative AI was utilized in the making of this game:
+(Claude Opus 5.5/Sonnet 5.5)
+AI was used for relatively repeative and formulative tasks that arent feasible for my
+current skill level, such as long branch algorithms, anti cheat solutions, etc.
+
+The game is STILL held up by a massive amount of my manual rewriting, recreation,
+endpointing, server scripting and local scripting. The whole weapon backend was 
+created by me, for example, the entire weapon core was made by me from an older
+project, the menu core is made by me, the game loop is created by me, the shop
+was created by me, and much more. VON's AI was tinkered manually and created by
+another manual source.
+
+NOTHING SHOWN TO THE END USER IS VISIBLY AI GENERATED.
+GENERATIVE AI WAS USED FOR SCRIPTING ONLY, AND ANYTHING YOU MAY SEE INGAME VISUALLY WAS BUILT MANUALLY
+BY OUR ANIMATOR AND ME
+
+AI Generation includes (but isnt limited to):
+Movement Formula (port from goldsrc)
+Future Anticheat solutions, specifically
+  :checkboundsofclip()
+  :formatusersecurity() (init)
+  :antiteleport()
+  (.. and 15 other functions)
+Visual window light creation and randomization
+Effect Radius Calculation (AOE, on screen effect calculation and intensity)
+Wallbang Fix
+Flashbang Fix
+.. and a medium couple amount of smaller functions
+
+We understand and stand the frusteration of people who believe AI is used maliciously
+in the world, and believe that the usage of AI in this game was necessary to keep
+up at the pace of events, animating, and client requests. We will never use generative
+AI unconciously and let it take over operations without backend review.
+
+
